@@ -1,0 +1,6 @@
+{
+  "name": "Iron Forge Fitness",
+  "description": "A premium, luxurious, high-performance gym website featuring bold gold-and-charcoal styling, custom BMI calculator, class schedules, transformation galleries, and interactive contact systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
